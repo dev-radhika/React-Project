@@ -1,0 +1,77 @@
+.home{
+    width:100%;
+}
+
+.hero{
+    position:relative;
+    height:100vh;
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+    text-align:center;
+    color:white;
+}
+
+.overlay h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.overlay p{
+    font-size:24px;
+}
+
+.booking-box{
+    position:absolute;
+    bottom:-70px;
+    left:50%;
+    transform:translateX(-50%);
+    width:90%;
+    background:white;
+    border-radius:10px;
+    padding:25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+    box-shadow:0 5px 20px rgba(0,0,0,.3);
+}
+
+.field{
+    display:flex;
+    flex-direction:column;
+}
+
+.field label{
+    font-weight:bold;
+    color:#333;
+    margin-bottom:8px;
+}
+
+.field input,
+.field select{
+    width:160px;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    outline:none;
+}
+
+.book-btn{
+    background:#ff2d55;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+}
+
+.book-btn:hover{
+    background:#e60045;
+}

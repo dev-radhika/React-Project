@@ -1,0 +1,109 @@
+.hero-section {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay {
+    text-align: center;
+    color: white;
+}
+
+.overlay h1 {
+    font-size: 65px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.overlay p {
+    font-size: 24px;
+    margin-bottom: 35px;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.search-container input {
+    width: 380px;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    background: #f0f0f0;
+    color: rgb(12, 11, 11);
+}
+
+.search-container button {
+    background: #a4c9cf;
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.search-container button:hover {
+    background: #000000;
+}
+
+.explore-btn {
+    background: #111;
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    border-radius: 6px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.explore-btn:hover {
+    background: #333;
+}
+
+/* Booking Card */
+
+.booking-card {
+    position: absolute;
+    bottom: -75px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.booking-field {
+    display: flex;
+    flex-direction: column;
+}
+
+.booking-field label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.booking-field input,
+.booking-field select {
+    width: 180px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+}
